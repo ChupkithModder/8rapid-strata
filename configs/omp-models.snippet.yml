@@ -1,0 +1,25 @@
+providers:
+  polystrata:
+    baseUrl: http://127.0.0.1:8080/v1
+    api: openai-completions
+    apiKey: none
+    models:
+      - id: qwen3.8-flash-next-abliterated-coder-iq3s
+        name: Qwen3.8-Flash-Next Orca-Abliterated Coder (local PolyStrata)
+        reasoning: true
+        input:
+          - text
+          - image
+        contextWindow: 262144
+        maxTokens: 65536
+        cost:
+          input: 0
+          output: 0
+          cacheRead: 0
+          cacheWrite: 0
+        compat:
+          supportsStore: false
+          supportsDeveloperRole: false
+          supportsReasoningEffort: true
+          maxTokensField: max_tokens
+          thinkingFormat: openai

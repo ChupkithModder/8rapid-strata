@@ -1,0 +1,27 @@
+{
+  "provider": {
+    "polystrata": {
+      "name": "PolyStrata (Local)",
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "http://127.0.0.1:8080/v1",
+        "apiKey": "none"
+      },
+      "models": {
+        "qwen3.8-flash-next-abliterated-coder-iq3s": {
+          "name": "Qwen3.8-Flash-Next Orca-Abliterated Coder (Local)",
+          "reasoning": true,
+          "tool_call": true,
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          },
+          "limit": {
+            "context": 262144,
+            "output": 65536
+          }
+        }
+      }
+    }
+  }
+}
